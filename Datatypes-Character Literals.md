@@ -14,4 +14,4 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 <img width="337" height="202" alt="Screenshot 2026-12-19 162413" src="https://github.com/user-attachments/assets/8b80bfb1-0245-40cb-8014-e22722b47c83" />
 
 ## Result
-Successfully wrote To write a Python program that prints the characters `'T'` and `'a'` using character literals.
+Successfully wrote a Python program that prints the characters `'T'` and `'a'` using character literals.
