@@ -16,6 +16,7 @@ To write a Python program that evaluates and prints the results of boolean and a
 
 ## 💻 Program
 Add Code here
+
 <img width="402" height="317" alt="Screenshot 2026-12-19 162258" src="https://github.com/user-attachments/assets/95b30c18-b4fc-46ac-9dab-403830eec844" />
 
 ## Output
