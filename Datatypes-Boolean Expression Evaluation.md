@@ -22,4 +22,4 @@ Add Code here
 <img width="375" height="246" alt="Screenshot 2026-12-19 162308" src="https://github.com/user-attachments/assets/d5588ec7-86f6-4236-8ec2-d279bfe187ca" />
 
 ## Result
-Successfully wrote To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
+Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
