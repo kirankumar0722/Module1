@@ -18,4 +18,4 @@ To write a Python program to check whether the given number is **even** or **odd
 <img width="313" height="207" alt="Screenshot 2026-12-19 162205" src="https://github.com/user-attachments/assets/b2965567-150d-4ce2-bb84-d306d06c665a" />
 
 ## Result
-Successfully wrote To write a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
+Successfully wrote a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
