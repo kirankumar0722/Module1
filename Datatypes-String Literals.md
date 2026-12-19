@@ -16,4 +16,4 @@ To write a Python program to read a string from the user and then print it.
 <img width="371" height="126" alt="Screenshot 2026-12-19 162630" src="https://github.com/user-attachments/assets/07af773e-7473-464b-8619-d9a55888823f" />
 
 ## Result
-Successfully wrote To write a Python program to read a string from the user and then print it.
+Successfully wrote a Python program to read a string from the user and then print it.
